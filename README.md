@@ -1,13 +1,10 @@
-# HFpEF-DrugRepurposing
+# HFpEF Drug Repurposing
 
 A network pharmacology pipeline for identifying drug repurposing candidates for **Heart Failure with Preserved Ejection Fraction (HFpEF)**.
 
-This pipeline integrates single-nucleus RNA-seq differential expression data with protein-protein interaction networks, signaling pathway analysis, and drug-target databases to systematically identify existing drugs that may be repurposed for HFpEF treatment.
-
-## Pipeline overview
+## Pipeline flowchart
 
 <p align="center">
-  <img src="docs/pipeline_overview.png" width="700">
 </p>
 
 ```
@@ -198,34 +195,31 @@ The SIGNOR pathway analysis evaluates proximity of hub proteins to 7 HFpEF-relev
 
 ## Methods summary
 
-1. **DEG extraction** — Significant differentially expressed genes (padj < 0.001, |logFC| >= 1) are extracted from HFpEF vs. control snRNA-seq data across cardiac cell types, excluding pseudo-bulk.
+1. **DEG extraction** Significant differentially expressed genes (padj < 0.001, |logFC| >= 1) are extracted from HFpEF vs. control snRNA-seq data across cardiac cell types, excluding pseudo-bulk.
 
-2. **PPI network & hub identification** — DEGs are mapped onto a STRING protein-protein interaction network in Cytoscape. CytoNCA computes degree, betweenness, and eigenvector centrality; the top 100 proteins per metric are combined into a hub shortlist.
+2. **PPI network & hub identification** DEGs are mapped onto a STRING protein-protein interaction network in Cytoscape. CytoNCA computes degree, betweenness, and eigenvector centrality; the top 100 proteins per metric are combined into a hub shortlist.
 
-3. **Tissue expression filtering** — Hub proteins are annotated with Human Protein Atlas data to flag those with heart-elevated expression (tissue enriched, group enriched, or tissue enhanced).
+3. **Tissue expression filtering** Hub proteins then annotated with Human Protein Atlas data to flag those with heart-elevated expression (tissue enriched, group enriched, or tissue enhanced).
 
-4. **Phenotype proximity** — The SIGNOR directed signaling network is used to compute weighted shortest-path distances from each hub to 7 disease-relevant phenotype nodes. Proteins reaching >= 5 phenotypes are retained.
+4. **Phenotype proximity** The SIGNOR directed signaling network is used to compute weighted shortest-path distances from each hub to 7 disease-relevant phenotype nodes. Proteins reaching >= 5 phenotypes are retained.
 
-5. **Functional enrichment** — The full DEG set is analyzed with g:Profiler (GO:BP, KEGG, Reactome, HPA, HP) at FDR < 0.001.
+5. **Functional enrichment** The full DEG set is analyzed with g:Profiler (GO:BP, KEGG, Reactome, HPA, HP) at FDR < 0.001.
 
-6. **Drug candidate identification** — Open Targets Platform is queried for drugs targeting the hub proteins, filtered for cardiovascular relevance, and classified by mechanism of action.
+6. **Drug candidate identification** Open Targets Platform is queried for drugs targeting the hub proteins, filtered for cardiovascular relevance, and classified by mechanism of action.
 
-7. **Directionality verification** — Drug-target action types (agonist, antagonist, inhibitor, etc.) are verified against Open Targets mechanistic data.
-
-## License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+7. **Directionality verification** Drug-target action types (agonist, antagonist, inhibitor, etc.) are verified against Open Targets mechanistic data.
 
 ## Citation
 
 If you use this pipeline in your research, please cite:
 
 ```
-[Your paper citation here]
+1. Hahn VS, Chaffin M, Simonson B, et al.: Single-cell analysis of human heart failure with preserved ejection fraction. Circ Res. 2026, 139:e327433. 10.1161/CIRCRESAHA.125.327433
+2. Ramos-Medina MJ, Echeverría-Garcés G, Kyriakidis NC, et al.: CardiOmics signatures reveal therapeutically actionable targets and drugs for cardiovascular diseases. Heliyon. 2024, 10:e23682. 10.1016/j.heliyon.2023.e23682
+
 ```
 
 ## Contact
 
-- **Author:** [Your Name]
-- **Email:** [your.email@institution.edu]
-- **Institution:** [Your Institution]
+- **Author:** Raditya Indrastata
+- **Email:** raditya.athallah@ui.ac.id
