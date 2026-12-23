@@ -1,0 +1,82 @@
+"source","term_id","term_name","p_value","term_size","intersection_size"
+"GO:BP","GO:0030029","actin filament-based process",1.53016909151219e-12,816,117
+"GO:BP","GO:0030198","extracellular matrix organization",3.61411804915608e-12,307,61
+"GO:BP","GO:0001525","angiogenesis",4.11919855499965e-12,546,88
+"GO:BP","GO:0006936","muscle contraction",1.02100957391159e-11,340,64
+"GO:BP","GO:0003018","vascular process in circulatory system",1.92617227758289e-11,270,55
+"GO:BP","GO:0030048","actin filament-based movement",2.32373991627383e-11,137,37
+"REAC","REAC:R-HSA-1474244","Extracellular matrix organization",5.01080152821014e-11,298,68
+"GO:BP","GO:0060047","heart contraction",4.3518340815988e-10,242,49
+"GO:BP","GO:0003015","heart process",1.56731926981572e-09,251,49
+"GO:BP","GO:0060048","cardiac muscle contraction",3.24691459214697e-09,139,34
+"GO:BP","GO:0086003","cardiac muscle cell contraction",7.02994838609106e-09,82,25
+"GO:BP","GO:0070252","actin-mediated cell contraction",7.50067051998378e-09,115,30
+"GO:BP","GO:0007507","heart development",1.78066600760855e-08,591,83
+"GO:BP","GO:0008016","regulation of heart contraction",2.1140346779229e-08,204,41
+"GO:BP","GO:0010232","vascular transport",3.24382657143085e-08,88,25
+"GO:BP","GO:0061337","cardiac conduction",3.56246612355644e-08,95,26
+"REAC","REAC:R-HSA-397014","Muscle contraction",1.55381992265927e-07,203,47
+"KEGG","KEGG:04820","Cytoskeleton in muscle cells",1.57460910258999e-07,233,51
+"KEGG","KEGG:04512","ECM-receptor interaction",1.57460910258999e-07,89,28
+"KEGG","KEGG:04518","Integrin signaling",2.43271108506189e-07,154,38
+"KEGG","KEGG:04510","Focal adhesion",2.43271108506189e-07,202,45
+"GO:BP","GO:0006941","striated muscle contraction",2.79975197908207e-07,181,36
+"GO:BP","GO:0043542","endothelial cell migration",1.49983567331561e-06,228,40
+"GO:BP","GO:0086002","cardiac muscle cell action potential involved in contraction",1.84550249584797e-06,59,18
+"GO:BP","GO:0001936","regulation of endothelial cell proliferation",1.97758605403571e-06,130,28
+"GO:BP","GO:0030036","actin cytoskeleton organization",4.4219185020961e-06,716,87
+"GO:BP","GO:0086001","cardiac muscle cell action potential",4.55394761824985e-06,83,21
+"GO:BP","GO:0001935","endothelial cell proliferation",6.03593864039212e-06,154,30
+"GO:BP","GO:0003205","cardiac chamber development",6.2228710865166e-06,171,32
+"REAC","REAC:R-HSA-392154","Nitric oxide stimulates guanylate cyclase",7.17847329777818e-06,21,12
+"GO:BP","GO:0003007","heart morphogenesis",8.4159523464401e-06,263,42
+"GO:BP","GO:1903779","regulation of cardiac conduction",9.42329189173015e-06,25,11
+"GO:BP","GO:0002027","regulation of heart rate",1.03850569098649e-05,102,23
+"GO:BP","GO:0007229","integrin-mediated signaling pathway",1.12785998195158e-05,118,25
+"GO:BP","GO:0055006","cardiac cell development",1.86384784324944e-05,83,20
+"REAC","REAC:R-HSA-5576891","Cardiac conduction",2.77375242611415e-05,130,31
+"GO:BP","GO:0099625","ventricular cardiac muscle cell membrane repolarization",3.31305268135803e-05,28,11
+"GO:BP","GO:0086005","ventricular cardiac muscle cell action potential",4.07091720833236e-05,34,12
+"GO:BP","GO:0003206","cardiac chamber morphogenesis",4.26661588468049e-05,127,25
+"REAC","REAC:R-HSA-3000178","ECM proteoglycans",4.68882406552961e-05,76,22
+"GO:BP","GO:0032970","regulation of actin filament-based process",4.79947507841632e-05,382,52
+"REAC","REAC:R-HSA-1474290","Collagen formation",5.14848936262231e-05,89,24
+"KEGG","KEGG:05410","Hypertrophic cardiomyopathy",5.37930988515326e-05,99,25
+"KEGG","KEGG:04020","Calcium signaling pathway",5.37930988515326e-05,251,46
+"GO:BP","GO:0007015","actin filament organization",5.58705165160403e-05,457,59
+"GO:BP","GO:0002026","regulation of the force of heart contraction",7.71167281481235e-05,25,10
+"REAC","REAC:R-HSA-1474228","Degradation of the extracellular matrix",9.41412579746998e-05,140,31
+"GO:BP","GO:0098915","membrane repolarization during ventricular cardiac muscle cell action potential",9.86585976625849e-05,16,8
+"GO:BP","GO:0046068","cGMP metabolic process",9.86585976625849e-05,16,8
+"GO:BP","GO:0045765","regulation of angiogenesis",0.000105224055019462,292,42
+"GO:BP","GO:0048738","cardiac muscle tissue development",0.000113988450340242,225,35
+"KEGG","KEGG:05412","Arrhythmogenic right ventricular cardiomyopathy",0.000117602294132772,86,22
+"GO:BP","GO:0061572","actin filament bundle organization",0.000128104254914334,162,28
+"GO:BP","GO:0099622","cardiac muscle cell membrane repolarization",0.000130309510357473,38,12
+"GO:BP","GO:0003231","cardiac ventricle development",0.000139747664149513,128,24
+"REAC","REAC:R-HSA-3000171","Non-integrin membrane-ECM interactions",0.000143943703002192,59,18
+"REAC","REAC:R-HSA-216083","Integrin cell surface interactions",0.000165752936497138,84,22
+"REAC","REAC:R-HSA-1650814","Collagen biosynthesis and modifying enzymes",0.000220162904286574,67,19
+"GO:BP","GO:0051017","actin filament bundle assembly",0.000240823275335157,159,27
+"KEGG","KEGG:05414","Dilated cardiomyopathy",0.000242931844908784,104,24
+"GO:BP","GO:0007263","nitric oxide mediated signal transduction",0.000251548423319109,23,9
+"GO:BP","GO:0010594","regulation of endothelial cell migration",0.000262847358801951,169,28
+"KEGG","KEGG:04022","cGMP-PKG signaling pathway",0.000267201817763303,163,32
+"GO:BP","GO:0003158","endothelium development",0.000283454282787249,134,24
+"GO:BP","GO:0003279","cardiac septum development",0.000347205098992372,110,21
+"GO:BP","GO:0002040","sprouting angiogenesis",0.00035619707605195,136,24
+"GO:BP","GO:0060419","heart growth",0.000421005892689221,79,17
+"GO:BP","GO:0060936","cardiac fibroblast cell development",0.000452211280542462,4,4
+"GO:BP","GO:0060935","cardiac fibroblast cell differentiation",0.000452211280542462,4,4
+"GO:BP","GO:0046069","cGMP catabolic process",0.000452211280542462,4,4
+"GO:BP","GO:0086065","cell communication involved in cardiac conduction",0.000452325869128716,57,14
+"GO:BP","GO:0086013","membrane repolarization during cardiac muscle cell action potential",0.000488717974215847,25,9
+"GO:BP","GO:0060420","regulation of heart growth",0.000544250954038462,58,14
+"GO:BP","GO:0033627","cell adhesion mediated by integrin",0.000556929531299303,89,18
+"GO:BP","GO:0003300","cardiac muscle hypertrophy",0.000557177699630977,81,17
+"GO:BP","GO:0010595","positive regulation of endothelial cell migration",0.000671798812273221,107,20
+"GO:BP","GO:0060421","positive regulation of heart growth",0.000683211106323615,32,10
+"REAC","REAC:R-HSA-418457","cGMP effects",0.000819898720308249,15,8
+"GO:BP","GO:0003229","ventricular cardiac muscle tissue development",0.000916466209611374,61,14
+"GO:BP","GO:1903115","regulation of actin filament-based movement",0.000978723596274923,40,11
+"GO:BP","GO:0055013","cardiac muscle cell development",0.000982407546740669,77,16

@@ -1,0 +1,28 @@
+"drug_name","gene","pipeline_action","OT_actionType","OT_moa","verified_direction","matches"
+"AMLODIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"AZELNIDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"BARNIDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"BENIDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"BEPRIDIL","CACNA1C","INHIBITS","BLOCKER","Voltage-gated calcium channel blocker","INHIBITS",TRUE
+"CILNIDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"DILTIAZEM","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"DRONEDARONE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"FELODIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"GABAPENTIN","CACNA1C","INHIBITS","MODULATOR","Voltage-gated calcium channel modulator","unclear",FALSE
+"ISRADIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"LACIDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"LERCANIDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"LEVAMLODIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"NICARDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"NICARDIPINE HYDROCHLORIDE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"NIFEDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"NISOLDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"NITRENDIPINE","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"VERAPAMIL","CACNA1C","INHIBITS","BLOCKER","Voltage-gated L-type calcium channel blocker","INHIBITS",TRUE
+"DROSPIRENONE","PGR","INHIBITS","AGONIST","Progesterone receptor agonist","ACTIVATES",FALSE
+"ALEGLITAZAR","PPARG","ACTIVATES","AGONIST","Peroxisome proliferator-activated receptor gamma agonist","ACTIVATES",TRUE
+"PIOGLITAZONE","PPARG","ACTIVATES","AGONIST","Peroxisome proliferator-activated receptor gamma agonist","ACTIVATES",TRUE
+"ROSIGLITAZONE","PPARG","ACTIVATES","AGONIST","Peroxisome proliferator-activated receptor gamma agonist","ACTIVATES",TRUE
+"TROGLITAZONE","PPARG","ACTIVATES","AGONIST","Peroxisome proliferator-activated receptor gamma agonist","ACTIVATES",TRUE
+"EPTIFIBATIDE","ITGB3","INHIBITS","INHIBITOR","Integrin alpha-IIb/beta-3 inhibitor","INHIBITS",TRUE
+"TIROFIBAN","ITGB3","INHIBITS","INHIBITOR","Integrin alpha-IIb/beta-3 inhibitor","INHIBITS",TRUE
