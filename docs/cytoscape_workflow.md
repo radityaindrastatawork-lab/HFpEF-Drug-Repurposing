@@ -39,8 +39,8 @@ This document describes the manual steps performed in Cytoscape between
 ## Expected output
 
 The exported `centrality_full.csv` should contain columns including:
-- `name` — STRING protein identifier (ENSP)
-- `Degree` — degree centrality
-- `Betweenness` — betweenness centrality
-- `Eigenvector` — eigenvector centrality
-- `display.name` — gene symbol
+- `name`: STRING protein identifier (ENSP)
+- `Degree`: degree centrality
+- `Betweenness`:  betweenness centrality
+- `Eigenvector`: eigenvector centrality
+- `display.name`: gene symbol
